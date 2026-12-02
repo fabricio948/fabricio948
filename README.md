@@ -4,8 +4,9 @@ Bem-vindo ao meu perfil! Sou um desenvolvedor backend apaixonado por criar solu�
 
 ## 💻 Tecnologias que utilizo no dia a dia
 
-- **TypeScript** - Linguagem principal
-- **Go** - Linguagem de programação
+- **JAVA** - Linguagem principal
+- **GO** - Linguagem de programação
+   - **SPRINGBOOT** - Linguagem de programação
 - **Docker** - Containerização e deployment
 - **Mensageria** - Comunicação assíncrona entre serviços
 - **PostgreSQL** - Banco de dados relacional
